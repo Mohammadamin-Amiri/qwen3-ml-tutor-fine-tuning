@@ -1,0 +1,14 @@
+# Core versions recorded in the historical notebook. Use the CUDA 12.8 torch wheel.
+torch==2.11.0
+transformers==5.16.1
+datasets==5.0.1
+peft==0.20.0
+trl==1.12.0
+
+# Runtime and notebook tools. Original versions were not logged.
+accelerate
+gradio
+safetensors
+jupyterlab
+ipykernel
+nbformat>=5.1.3
